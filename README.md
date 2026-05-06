@@ -2,7 +2,7 @@
 
 Hi! My name is Kevin and I am a new person trying to learn to code.
 
-At the moment I am mostly interested in the data analyst or full stack developer route, however not knowing so much about coding yet this could easily change.
+At the moment I am mostly interested in the data analyst or software developer route, however not knowing so much about coding yet this could easily change.
 
 I am very excited to start learning, if you have any tips for me please share them so I can develop as a developer (get it haha)
 <!--
